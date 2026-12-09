@@ -99,10 +99,6 @@ legacy/                # Original single-file prototype
 6. إضافة analytics وmonitoring.
 7. استبدال صور Unsplash بصور الجيم الأصلية المضغوطة بصيغ WebP/AVIF.
 
-## Screenshots
-
-أضف لقطات الشاشة الحقيقية داخل `docs/screenshots/` عند تجهيز نسخة الإنتاج، ثم حدّث هذا القسم.
-
 ## License
 
 Internal project / portfolio use.
